@@ -283,6 +283,7 @@
 "Options" = "ตัวเลือก";
 "Override auto-detection with a custom IDE base path" = "แทนที่การตรวจหาอัตโนมัติด้วยเส้นทางพื้นฐาน IDE แบบกําหนดเอง";
 "Overview" = "ภาพรวม";
+"Overall" = "ทั้งหมด";
 "Overview rows always follow provider order." = "แถวภาพรวมจะเป็นไปตามลําดับของผู้ให้บริการเสมอ";
 "Overview tab providers" = "ผู้ให้บริการแท็บภาพรวม";
 "Paste API key…" = "วาง API คีย์...";
@@ -675,6 +676,7 @@
 "multi_account_layout_subtitle" = "เลือกการสลับบัญชีแบบแบ่งกลุ่มหรือบัตรบัญชีแบบเรียงซ้อน";
 "multi_account_layout_segmented" = "แบ่งกลุ่ม";
 "multi_account_layout_stacked" = "ซ้อนกัน";
+"multi_account_layout_compact" = "กะทัดรัด";
 "overview_tab_providers_title" = "ผู้ให้บริการแท็บภาพรวม";
 "configure" = "กําหนดค่า...";
 "overview_enable_merge_icons_hint" = "เปิดใช้งานไอคอนผสานเพื่อกําหนดค่าผู้ให้บริการแท็บภาพรวม";

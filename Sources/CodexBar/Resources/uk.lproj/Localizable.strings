@@ -299,6 +299,7 @@
 "Options" = "Параметри";
 "Override auto-detection with a custom IDE base path" = "Використовувати власний базовий шлях до IDE замість автовизначеного";
 "Overview" = "Огляд";
+"Overall" = "Загалом";
 "Overview rows always follow provider order." = "Порядок рядків в «Огляді» завжди відповідає порядку постачальників.";
 "Overview tab providers" = "Постачальники вкладки «Огляд»";
 "Paste API key…" = "Вставити ключ API…";
@@ -669,6 +670,7 @@
 "multi_account_layout_subtitle" = "Виберіть сегментоване перемикання облікових записів або складені картки облікових записів.";
 "multi_account_layout_segmented" = "Сегментований";
 "multi_account_layout_stacked" = "Один під одним";
+"multi_account_layout_compact" = "Компактний";
 "overview_tab_providers_title" = "Постачальники вкладки «Огляд»";
 "configure" = "Налаштувати…";
 "overview_enable_merge_icons_hint" = "Увімкніть «Об’єднати значки», щоб налаштувати постачальників вкладки «Огляд».";

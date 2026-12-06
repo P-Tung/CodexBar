@@ -283,6 +283,7 @@
 "Options" = "گزینه ها";
 "Override auto-detection with a custom IDE base path" = "لغو تشخیص خودکار با یک مسیر پایه سفارشی IDE";
 "Overview" = "بررسی اجمالی";
+"Overall" = "کلی";
 "Overview rows always follow provider order." = "ردیف های نمای کلی همیشه مطابق با ترتیب ارائه دهنده انجام می شوند.";
 "Overview tab providers" = "ارائه دهندگان تب مرور کلی";
 "Paste API key…" = "کلید API بچسبان...";
@@ -675,6 +676,7 @@
 "multi_account_layout_subtitle" = "کارت های حساب سوئیچینگ تقسیم شده یا کارت های حساب انباشته را انتخاب کنید.";
 "multi_account_layout_segmented" = "بخش بندی شده";
 "multi_account_layout_stacked" = "انباشته شده";
+"multi_account_layout_compact" = "فشرده";
 "overview_tab_providers_title" = "ارائه دهندگان تب مرور کلی";
 "configure" = "پیکربندی کن...";
 "overview_enable_merge_icons_hint" = "فعال سازی Merge Icons برای پیکربندی ارائه دهندگان تب نمای کلی.";

@@ -1055,24 +1055,14 @@ extension StatusItemController {
             accounts: display.accounts,
             selectedIndex: display.activeIndex,
             width: width,
+            overviewSelected: display.overviewSelected,
+            onSelectOverview: { [weak self, weak menu] in
+                self?.setAccountOverviewSelected(true, for: display.provider, menu: menu)
+            },
             onSelect: { [weak self, weak menu] index -> Task<Void, Never>? in
-                guard let self, let menu, display.accounts.indices.contains(index) else { return nil }
-                let selectedAccount = display.accounts[index]
-                self.advanceMenuInteraction(for: menu)
-                self.settings.setActiveTokenAccountIndex(index, for: display.provider)
-                self.store.activateCachedTokenAccountSnapshot(
-                    provider: display.provider,
-                    accountID: selectedAccount.id)
-                self.applyIcon(phase: nil)
-                self.deferSwitcherMenuRebuildIfStillVisible(menu, provider: display.provider)
-                return Task { @MainActor [weak self, weak menu] in
-                    guard let self else { return }
-                    await ProviderInteractionContext.$current.withValue(.userInitiated) {
-                        await self.store.refreshProvider(display.provider)
-                    }
-                    guard let menu else { return }
-                    self.deferSwitcherMenuRebuildIfStillVisible(menu, provider: display.provider)
-                }
+                guard let self, display.accounts.indices.contains(index) else { return nil }
+                self.setAccountOverviewSelected(false, for: display.provider, menu: menu)
+                return self.activateTokenAccount(display.accounts[index], provider: display.provider, menu: menu)
             })
         let item = NSMenuItem()
         item.title = ""
@@ -1091,8 +1081,13 @@ extension StatusItemController {
             selectedAccountID: display.activeVisibleAccountID,
             width: width,
             hidePersonalInfo: self.settings.hidePersonalInfo,
+            overviewSelected: display.overviewSelected,
+            onSelectOverview: { [weak self, weak menu] in
+                self?.setAccountOverviewSelected(true, for: .codex, menu: menu)
+            },
             onSelect: { [weak self, weak menu] account in
                 guard let self else { return }
+                self.setAccountOverviewSelected(false, for: .codex, menu: menu)
                 self.handleCodexVisibleAccountSelection(account, menu: menu)
             })
         let item = NSMenuItem()

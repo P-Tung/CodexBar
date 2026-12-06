@@ -265,6 +265,7 @@
 "Options" = "Options";
 "Override auto-detection with a custom IDE base path" = "Override auto-detection with a custom IDE base path";
 "Overview" = "Overview";
+"Overall" = "Overall";
 "Overview rows always follow provider order." = "Overview rows always follow provider order.";
 "Overview tab providers" = "Overview tab providers";
 "Paste API key…" = "Paste API key…";
@@ -655,9 +656,10 @@
 "show_credits_extra_usage_title" = "Show optional credits, spending & billing details";
 "show_credits_extra_usage_subtitle" = "Applies across providers. Individual visibility settings still apply. Codex and Claude limit reset credits and plan dates are controlled separately.";
 "multi_account_layout_title" = "Multi-account layout";
-"multi_account_layout_subtitle" = "Choose segmented account switching or stacked account cards.";
+"multi_account_layout_subtitle" = "Choose segmented account switching, stacked account cards, or a compact list led by the active account.";
 "multi_account_layout_segmented" = "Segmented";
 "multi_account_layout_stacked" = "Stacked";
+"multi_account_layout_compact" = "Compact";
 "overview_tab_providers_title" = "Overview providers";
 "configure" = "Configure…";
 "overview_enable_merge_icons_hint" = "Turn on Merge icons to configure Overview providers.";

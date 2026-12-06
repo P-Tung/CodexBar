@@ -306,6 +306,7 @@
 "Options" = "選項";
 "Override auto-detection with a custom IDE base path" = "使用自訂 IDE 基礎路徑覆蓋自動偵測";
 "Overview" = "概覽";
+"Overall" = "全部";
 "Overview rows always follow provider order." = "概覽列一律依提供者順序排列。";
 "Overview tab providers" = "概覽標籤提供者";
 "Paste API key…" = "貼上 API 金鑰…";
@@ -668,6 +669,7 @@
 "multi_account_layout_subtitle" = "選擇分段帳號切換或堆疊帳號卡片。";
 "multi_account_layout_segmented" = "分段";
 "multi_account_layout_stacked" = "堆疊";
+"multi_account_layout_compact" = "精簡";
 "overview_tab_providers_title" = "概覽標籤提供者";
 "configure" = "設定…";
 "overview_enable_merge_icons_hint" = "啟用「合併圖示」以設定「概覽」標籤中的提供者。";

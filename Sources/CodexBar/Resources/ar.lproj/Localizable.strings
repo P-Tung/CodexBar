@@ -283,6 +283,7 @@
 "Options" = "الخيارات";
 "Override auto-detection with a custom IDE base path" = "تجاوز الكشف التلقائي باستخدام مسار IDE الأساسي المخصص";
 "Overview" = "نظرة عامة";
+"Overall" = "الكل";
 "Overview rows always follow provider order." = "الصفوف العامة دائما تتبع ترتيب مقدم الخدمة.";
 "Overview tab providers" = "نظرة عامة على مزودي تبويب";
 "Paste API key…" = "الصق API المفتاح...";
@@ -675,6 +676,7 @@
 "multi_account_layout_subtitle" = "اختر تبديل الحسابات المجزأة أو بطاقات الحساب المكدسة.";
 "multi_account_layout_segmented" = "مقسم";
 "multi_account_layout_stacked" = "مكدس";
+"multi_account_layout_compact" = "مدمج";
 "overview_tab_providers_title" = "نظرة عامة على مزودي تبويب";
 "configure" = "تكوين...";
 "overview_enable_merge_icons_hint" = "تفعيل أيقونات الدمج لتكوين مزودي تبويب النظرة العامة.";
